@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
       //корневой всегда держится в памяти
-      home: const AuthPage(title: ""),
+      home: const MyHomePage(title: ""),
     );
   }
 }
